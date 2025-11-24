@@ -1,0 +1,13 @@
+Month,Product_A,Product_B,Product_C,Product_D,Total_Sales,Average_Sales,Month_Over_Month_Growth,Quarter,Max_Sales_Product,Min_Sales_Product
+1,55,73,45,32,205,51.25,0.0,Q1,Product_B,Product_D
+2,76,51,51,37,215,53.75,5.0,Q1,Product_A,Product_D
+3,92,36,24,28,180,45.0,-16.0,Q1,Product_A,Product_C
+4,70,53,35,35,193,48.25,7.0,Q2,Product_A,Product_C
+5,71,73,44,35,223,55.75,16.0,Q2,Product_B,Product_D
+6,91,33,38,32,194,48.5,-13.0,Q2,Product_A,Product_D
+7,90,42,20,13,165,41.25,-15.0,Q3,Product_A,Product_D
+8,93,78,26,40,237,59.25,44.0,Q3,Product_A,Product_C
+9,84,59,35,18,196,49.0,-17.0,Q3,Product_A,Product_D
+10,80,76,21,23,200,50.0,2.0,Q4,Product_A,Product_C
+11,84,30,56,18,188,47.0,-6.0,Q4,Product_A,Product_D
+12,84,55,23,14,176,44.0,-6.0,Q4,Product_A,Product_D
